@@ -20,7 +20,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "cookie": "^2.0.1",
+    "cookie": "^2.0.2",
     "cross-fetch": "^4.1.0"
   },
   "devDependencies": {
