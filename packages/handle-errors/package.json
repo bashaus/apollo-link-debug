@@ -20,7 +20,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@apollo/client": "^4.3.8"
+    "@apollo/client": "^4.3.12"
   },
   "peerDependencies": {
     "@apollo/client": "^4"
